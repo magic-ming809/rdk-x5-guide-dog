@@ -1,0 +1,10 @@
+[Unit]
+Description=Delay RDK X5 BPU YOLOv8 until camera hardware is ready
+
+[Timer]
+OnBootSec=60
+AccuracySec=1
+Unit=rdk-bpu-yolo.service
+
+[Install]
+WantedBy=timers.target

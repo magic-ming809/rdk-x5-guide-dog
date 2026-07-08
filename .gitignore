@@ -1,0 +1,11 @@
+.env
+*.env
+*.key
+*.pem
+*.bin
+*.wav
+*.mp3
+*.nv12
+*.log
+__pycache__/
+assets/audio_cache/
